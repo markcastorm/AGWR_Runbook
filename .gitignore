@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Output files (timestamped runs)
+output/
+downloads/
+
+# Run history (auto-generated, machine-specific)
+run_history.json
+
+# Debug artifacts
+debug_*.png
+debug_*.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
